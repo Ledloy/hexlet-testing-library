@@ -1,6 +1,9 @@
 import stylistic from '@stylistic/eslint-plugin'
+
 import testingLibrary from 'eslint-plugin-testing-library'
+
 import jestDom from 'eslint-plugin-jest-dom'
+
 import vitest from 'eslint-plugin-vitest'
 
 export default [
@@ -20,7 +23,7 @@ export default [
       '@stylistic/no-multiple-empty-lines': ['error', { max: 1 }],
     },
   },
-  
+
   // Глобальные правила проекта
   {
     rules: {
